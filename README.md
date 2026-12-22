@@ -84,7 +84,7 @@
 | [**熊云机场**](https://172.235.60.133:15000/#/register?code=TzyKReOB)  | **5G 试用**包 · [官网](https://xn--9kq856f.com/) | 不用过墙   | 3.9￥/18G                   | 34.9￥/90G | 2023-06-11 |
 | [**NanoCloud**](https://edu.360buyimg.men/auth/register?code=Lg89FEpp) | **5G 试用**，⭐**速度快**                         | 不用过墙   | 2￥/100G，10￥/300G         | ---        | 2023-12-07 |
 | [**FSCloud**](https://web.fscloud.app/#/register?code=dDGiGWbI)        | ⭐**3 天免费试用**                                | 需过墙     | 12￥/1.2TB，13￥(年)/100G月 | 99￥/1000G | 2024-02-2  |
-| [**inets**](https://inets.io/#/register?code=R5HwzjhB)                 | 准备试用中，Reality 协议，缺点偏贵               | 不用过墙   | 7.5￥/50G                   | ---        | 2025-03-14 |
+| [**inets**](https://inets.io/#/register?code=R5HwzjhB)                 | 准备试用中，Reality 协议，缺点偏贵               | 需过墙     | 7.5￥/50G                   | ---        | 2025-03-14 |
 
 ### 📦 量大管饱 / 包年便宜
 

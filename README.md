@@ -90,14 +90,18 @@
 
 > ⚠️ **同名机场提示**：表里有两家都叫「一元机场」，但**不是同一家**——一家是 `vgvg.vg`（不用过墙、自用 1 年），另一家是 `.top`（量大管饱）。别点错。
 
-### 新机场（刚上线）
+### 新机场/待试用
 
 > 新机场不知道能坚持多久，**可以试用，不建议多买**。有新的我会更新在这里。
+>
+> 准备测试使用的也会放这里。
 
-| 机场名                                                          | 特点                                     | 是否需过墙 | 最低(月)套餐 | 最低不限时 | 开始时间 |
-| --------------------------------------------------------------- | ---------------------------------------- |:----------:| ------------ | ---------- | -------- |
-| [念云](https://xnyun.wiki/#register?code=1kekKDLO)              | 待试用...优惠码1212                      | 不用过墙   | 12￥/150G    | 89￥/1000G | 2026.03  |
-| [小明Cloud](https://47.239.8.1/#/register?invite_code=HTfkhncm) | 待试用-[官网](https://dh.xiaoming8.com/) | 不用过墙   | 5￥/600G     | -          | -        |
+| 机场名                                                          | 特点                                     | 是否需过墙 | 最低(月)套餐 | 最低不限时  | 开始时间 |
+| --------------------------------------------------------------- | ---------------------------------------- |:----------:| ------------ | ----------- | -------- |
+| [念云](https://xnyun.wiki/#register?code=1kekKDLO)              | 待试用...优惠码1212                      | 不用过墙   | 12￥/150G    | 89￥/1000G  | 2026.03  |
+| [小明Cloud](https://47.239.8.1/#/register?invite_code=HTfkhncm) | 待试用-[官网](https://dh.xiaoming8.com/) | 不用过墙   | 5￥/600G     | -           | -        |
+| [老狗机场](https://laogou.biz/register?ref=AL658A4C76)          | 待试用-每日送200M，¥0.2/GB无需订阅       | 不用过墙   | -            | -           | -        |
+| [二狗云](https://216.236.58.224:8443/#/register?code=JrKnClly)  | 待试用-不限速-大流量-邀请三个自己免费    | 不用过墙   | 9￥/500G     | 119￥/1000G |          |
 
 ---
 
@@ -161,11 +165,7 @@ A：因为这是我的推荐链接，我拿一点推荐佣金。**价格跟我�
 | **[v2rayNvpn](https://github.com/githubvpn007/v2rayNvpn)**                            | 比较专业稳定的机场                                      | 7.1k                                    |
 | **[fly](https://github.com/029danio/fly)**                                            | 机场节点评测，每月更新                                  | 3.2k                                    |
 | **[SSV2RayTrojanSSRClash](https://github.com/OverTheWallNode/SSV2RayTrojanSSRClash)** | 有中级、高级推荐，⭐**中端有很多免费试用机场**           | 2.9k                                    |
-| **[jichangtuijian](https://github.com/VPN-tuijian/jichangtuijian)**                   | 中端测评，最低 15￥/月                                  | 2.7k                                    |
-| **[The-40-Best-VPNs](https://github.com/John19187/The-40-Best-VPNs)**                 | **"每周核查"机制是最大价值**                            | 2.5k                                    |
-| [**dijiajichang**](https://github.com/KaWaIDeSuNe/dijiajichang)                       | 月付≤10元低价，定位清晰，附试用机场                     | 2.3k                                    |
 | **[jichangtizi-tuijian](https://github.com/Abao130/jichangtizi-tuijian)**             | 持续实测，少数标明实测方法的：IEPL/IPLC、晚高峰测速     | 1.4k                                    |
-| **[kjfx](https://github.com/kjfx/kjfx)**                                              | 简单列表，介绍不够详细，待测试！                        | 881                                     |
 | [今日VPN优惠推荐](https://1.x31415926.top/cn.html)                                    | 各种**今日 VPN 优惠推荐**，猎奇可以尝试，欢迎反馈好用的 | [网站](https://1.x31415926.top/cn.html) |
 | [VPN 机场严选](https://flyvpn88.top/)                                                 | 稳定高速 VPN 机场严选，每一家都经过真实购买实测         | [网站](https://flyvpn88.top/)           |
 
